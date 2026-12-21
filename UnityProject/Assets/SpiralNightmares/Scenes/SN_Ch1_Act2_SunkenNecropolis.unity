@@ -48220,6 +48220,84 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -3971470169408002135, guid: eda3a438ee2de418091861245ab09912, type: 3}
+--- !u!1001 &1514980179
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2041955061}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.3625
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.3625
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.3625
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 57
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -5.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 990ba22901d684530b099673ff4c2435, type: 2}
+    - target: {fileID: 919132149155446097, guid: 705a03e284627168590807c0bef49092, type: 3}
+      propertyPath: m_Name
+      value: GB_Crypt_A2R4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 705a03e284627168590807c0bef49092, type: 3}
+--- !u!4 &1514980180 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 705a03e284627168590807c0bef49092, type: 3}
+  m_PrefabInstance: {fileID: 1514980179}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1515457584
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -62235,6 +62313,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 54414525cb27e9e06812d557e65ba4d3, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 54414525cb27e9e06812d557e65ba4d3, type: 3}
       propertyPath: m_Name
       value: CryptSmall_A2R4
@@ -71360,6 +71442,7 @@ Transform:
   - {fileID: 1452027220}
   - {fileID: 214602476}
   - {fileID: 1712147600}
+  - {fileID: 1514980180}
   m_Father: {fileID: 1204597865}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2042721840
