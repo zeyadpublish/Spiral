@@ -1,0 +1,32 @@
+# Unity generated
+UnityProject/[Ll]ibrary/
+UnityProject/[Tt]emp/
+UnityProject/[Oo]bj/
+UnityProject/[Bb]uild/
+UnityProject/[Bb]uilds/
+UnityProject/[Ll]ogs/
+UnityProject/[Uu]ser[Ss]ettings/
+UnityProject/[Mm]emoryCaptures/
+UnityProject/*.csproj
+UnityProject/*.sln
+UnityProject/.vs/
+# copies, scratch, installers
+_rec_clean/
+_install/
+_license/
+_license_probe/
+Temp/
+Recordings/
+_rec_ch1/frames*/
+_rec_ch1/probe*/
+**/frames_take*/
+*.log
+*.mp4
+*.blend1
+# review scratch and working folders
+_gb*/
+_ch1/
+_phase1/
+_acts/
+_rec_ch1/
+Logs/
