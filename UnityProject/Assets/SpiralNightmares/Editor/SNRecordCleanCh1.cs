@@ -213,9 +213,18 @@ public class SNCleanRecorder : MonoBehaviour
         L("clean recording start " + System.DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + " (UTC+4) gfx=" + SystemInfo.graphicsDeviceType);
         yield return null;
         int lastAct = Act1Only ? 1 : 4;
-        for (act = 1; act <= lastAct; act++)
+        int firstAct = 1;
+        { var sa = System.Environment.GetEnvironmentVariable("SN_STARTACT"); int v; if (!string.IsNullOrEmpty(sa) && int.TryParse(sa, out v) && v >= 2 && v <= 4) { firstAct = v; lastAct = v; } }
+        if (firstAct > 1)
         {
-            if (act > 1)
+            SNActFlow.autoAdvance = false;
+            SceneManager.LoadScene("SN_Ch1_Act" + firstAct + "_SunkenNecropolis");
+            yield return null; yield return null;
+            SNActFlow.autoAdvance = false;
+        }
+        for (act = firstAct; act <= lastAct; act++)
+        {
+            if (act > firstAct)
             {
                 // already faded to black: load the next act
                 SNActFlow.autoAdvance = false;
@@ -238,7 +247,7 @@ public class SNCleanRecorder : MonoBehaviour
             if (act == 3) yield return Act3();
             if (act == 4) yield return Act4();
             yield return ActEnd();
-            if (act == 1 && Act1Only)
+            if ((act == 1 && Act1Only) || act == firstAct && firstAct > 1)
             {
                 // Act 1 only: hold on the mirror transition (glow, children drawn in, fade) and stop.
                 var mt = FindAnyObjectByType<SNMirrorTransition>();

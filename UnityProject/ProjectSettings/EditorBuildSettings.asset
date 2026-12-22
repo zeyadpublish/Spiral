@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_MainMenu.unity
+    guid: 7cb8d75bbdfa2dd7c90deb2f350ed619
+  - enabled: 1
     path: Assets/SpiralNightmares/Scenes/SN_Phase1_Temple.unity
     guid: 24213df6142115958a3caa6092d79803
   - enabled: 1
@@ -23,5 +26,65 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/SpiralNightmares/Scenes/SN_Ch1_Act4_SunkenNecropolis.unity
     guid: 5f79829d33a84f56abf21aac4dc9787f
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch2_Act1_CandyFactory.unity
+    guid: 28b192c1df4a3c37db6a56372271539d
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch2_Act2_CandyFactory.unity
+    guid: 11154c5a39b825bf281aad129444ff0b
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch2_Act3_CandyFactory.unity
+    guid: 059d049047a394c7ba07c5038f24ab77
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch2_Act4_CandyFactory.unity
+    guid: 57e07e03a1a9517c0b59d46820470dc8
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch3_Act1_FloatingCarnevale.unity
+    guid: 4efd35f1a2b8d8fd1997991063977179
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch3_Act2_FloatingCarnevale.unity
+    guid: f79fb9bd6504dcbc9b7132a78881410a
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch3_Act3_FloatingCarnevale.unity
+    guid: 810a761ca1886c68bbf7ee75ce601762
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch3_Act4_FloatingCarnevale.unity
+    guid: 0999369a2cbce4124a6be464b0f8c241
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch4_Act1_AbandonedInstitute.unity
+    guid: bff0d998473cbd58cbf9428de4c63936
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch4_Act2_AbandonedInstitute.unity
+    guid: fdf3ee143011c0052aa11c06d1fc7047
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch4_Act3_AbandonedInstitute.unity
+    guid: c58fb091410db20278e3f3a51fcfd293
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch4_Act4_AbandonedInstitute.unity
+    guid: 571a73d97a686d94b987ed6badeef6f1
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch5_Act1_FoundryOfHollows.unity
+    guid: 209b03eeb8806bf23aa768a6402536a5
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch5_Act2_FoundryOfHollows.unity
+    guid: 6076fb87bd86f4db48360646ee7da78d
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch5_Act3_FoundryOfHollows.unity
+    guid: 41dba76334d3fbac2aeda3dbe540b2d4
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch5_Act4_FoundryOfHollows.unity
+    guid: 4da58abdf441aa0499969ace327913d6
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch6_Act1_MirrorLighthouse.unity
+    guid: e6aa99a510a3c6fd7a9dc1cbcb7d61c3
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch6_Act2_MirrorLighthouse.unity
+    guid: b42498311743b89d6b91775bf4b09017
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch6_Act3_MirrorLighthouse.unity
+    guid: 6a6d465b61a4815fcb7ab0031fcab8a6
+  - enabled: 1
+    path: Assets/SpiralNightmares/Scenes/SN_Ch6_Act4_MirrorLighthouse.unity
+    guid: 77f854109a2173e5d92fbc0d6aaf4e60
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

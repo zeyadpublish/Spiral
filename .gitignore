@@ -10,23 +10,38 @@ UnityProject/[Mm]emoryCaptures/
 UnityProject/*.csproj
 UnityProject/*.sln
 UnityProject/.vs/
-# copies, scratch, installers
-_rec_clean/
+_rec_clean/[Ll]ibrary/
+_license_probe/[Ll]ibrary/
+# installers and license files
 _install/
 _license/
-_license_probe/
-Temp/
-Recordings/
-_rec_ch1/frames*/
-_rec_ch1/probe*/
-**/frames_take*/
-*.log
-*.mp4
 *.blend1
-# review scratch and working folders
-_gb*/
-_ch1/
-_phase1/
-_acts/
+_rec_clean/**/[Ll]ibrary/
+_rec_clean/**/[Tt]emp/
+_license_probe/
+
+# Scratch, recordings, raw downloads, and temp logs (too large for GitHub)
+Assets_Raw/
+Recordings/
 _rec_ch1/
+_rec_clean/
+_boss_anims/
+_cgt/
+_ch1/
+_ch2/
+_ch3/
+_gb*/
+_hosp/
+_maps/
+_maps2/
+_menu/
+_phase1/
+Temp/
 Logs/
+_acts/rec/
+_acts/*.log
+_acts/nw_backup*/
+*.mp4
+*.zip
+*.rar
+*.7z

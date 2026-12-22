@@ -159,7 +159,14 @@ namespace SpiralNightmares
             foreach (var mr in hidden) if (mr) mr.enabled = true;
             if (qr) qr.enabled = true;
             // GB-15o: the glass shows the next world (Act 2), softly blurred, not a reflection of this room.
-            if (!nextWorld) nextWorld = Resources.Load<Texture2D>("SN_NextWorld_Act2");
+            if (!nextWorld)
+            {
+                // GB-all: each act's mirror shows the world of the next act.
+                string sn = UnityEngine.SceneManagement.SceneManager.GetActiveScene().name;
+                string nw = sn.Contains("Act2") ? "SN_NextWorld_Act3" : (sn.Contains("Act3") || sn.Contains("Act4")) ? "SN_NextWorld_Act4" : "SN_NextWorld_Act2";
+                nextWorld = Resources.Load<Texture2D>(nw);
+                if (!nextWorld) nextWorld = Resources.Load<Texture2D>("SN_NextWorld_Act2");
+            }
             RenderTexture src = nextWorld ? null : reflRT;
             if (nextWorld)
             {

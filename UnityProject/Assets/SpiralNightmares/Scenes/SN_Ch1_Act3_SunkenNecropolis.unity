@@ -1481,6 +1481,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_7_3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1646,6 +1650,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_5_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2276,6 +2284,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_5_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4037,6 +4049,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_5_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4203,6 +4219,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_44_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4298,6 +4318,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_10_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4647,6 +4671,7 @@ GameObject:
   m_Component:
   - component: {fileID: 145173395}
   - component: {fileID: 145173396}
+  - component: {fileID: 145173397}
   m_Layer: 0
   m_Name: MirrorLight
   m_TagString: Untagged
@@ -4734,6 +4759,35 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &145173397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 145173394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &148972723
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5167,6 +5221,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_15_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5710,6 +5768,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_10_6
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5961,6 +6023,7 @@ GameObject:
   m_Component:
   - component: {fileID: 186640021}
   - component: {fileID: 186640020}
+  - component: {fileID: 186640022}
   m_Layer: 0
   m_Name: LanternLight_A3R1
   m_TagString: Untagged
@@ -6048,6 +6111,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &186640022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 186640019}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &188885495
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6418,6 +6510,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_9_3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6751,6 +6847,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_9_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8140,6 +8240,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_12_5
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9112,6 +9216,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_14_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9623,6 +9731,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_29_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9911,6 +10023,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_5_5
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10072,6 +10188,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
       propertyPath: m_Name
       value: DividerUpper_111_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10514,6 +10634,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_9_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12547,7 +12671,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 1
+  m_RenderPostProcessing: 0
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -12627,8 +12751,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 368533849}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.16490506, y: 0.16645402, z: -0.028247036, w: 0.97175175}
-  m_LocalPosition: {x: -4, y: 7.65, z: -18}
+  m_LocalRotation: {x: 0.16890292, y: 0.1802337, z: -0.031431988, w: 0.96850383}
+  m_LocalPosition: {x: 109.3, y: 4, z: -8.3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -12798,6 +12922,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_24_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13757,6 +13885,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_8_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13952,6 +14084,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_5_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14226,6 +14362,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_12_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14647,6 +14787,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_26_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14691,6 +14835,7 @@ GameObject:
   - component: {fileID: 443987135}
   - component: {fileID: 443987134}
   - component: {fileID: 443987133}
+  - component: {fileID: 443987136}
   m_Layer: 0
   m_Name: ActExit_Trigger
   m_TagString: Untagged
@@ -14761,6 +14906,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 4, y: 3, z: 4}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &443987136
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443987131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42b44771737e2fbb6a1ca4af62a6d4b9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpiralNightmares.SNMirrorTransition
+  exit: {fileID: 443987134}
+  mirror: {fileID: 2108605228}
+  glowTime: 0.8
+  drawTime: 2.6
+  fadeTime: 1.2
 --- !u!1001 &449666008
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14824,6 +14986,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_43_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14898,6 +15064,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_5_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15279,6 +15449,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_44_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15637,6 +15811,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_25_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15877,6 +16055,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_10_5
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15950,6 +16132,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_11_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16749,6 +16935,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_14_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17800,6 +17990,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_8_3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17935,6 +18129,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_13_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18008,6 +18206,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_11_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24238,6 +24440,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_9_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24503,6 +24709,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_8_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24874,6 +25084,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_7_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25031,7 +25245,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &609322359
 Transform:
   m_ObjectHideFlags: 0
@@ -25144,6 +25358,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_13_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25318,6 +25536,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_6_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25946,6 +26168,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_14_3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -26372,6 +26598,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_28_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -26930,6 +27160,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_15_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -27609,6 +27843,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_8_5
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -27682,6 +27920,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_15_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -28016,6 +28258,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_5_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -28891,6 +29137,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_12_4
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -29156,6 +29406,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_25_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -29436,6 +29690,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_12_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -31299,6 +31557,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_7_4
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31452,6 +31714,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
       propertyPath: m_Name
       value: DividerUpper_111_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -32445,6 +32711,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_6_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -35470,6 +35740,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DividerUpper_111_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -37611,6 +37885,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_26_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -38366,6 +38644,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_43_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -39663,6 +39945,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_26_2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -39836,6 +40122,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_7_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -41063,6 +41353,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_10_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -41228,6 +41522,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_9_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -41529,6 +41827,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_8_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -42238,6 +42540,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1146635387}
   - component: {fileID: 1146635388}
+  - component: {fileID: 1146635389}
   m_Layer: 0
   m_Name: GlassCase_A3R4_Light
   m_TagString: Untagged
@@ -42325,6 +42628,35 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1146635389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1146635386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &1149939158
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -42695,6 +43027,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_14_2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -42960,6 +43296,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_29_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -43463,6 +43803,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_12_2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -43536,6 +43880,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_13_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -43803,6 +44151,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_9_4
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -43877,6 +44229,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_8_2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -43950,6 +44306,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_6_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -44322,6 +44682,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_10_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -44802,6 +45166,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_9_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -45366,6 +45734,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_11_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -46847,6 +47219,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_6_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -46920,6 +47296,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_42_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -47166,6 +47546,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
       propertyPath: m_Name
       value: DividerUpper_111_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -48122,6 +48506,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_42_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -49941,6 +50329,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_41_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -50014,6 +50406,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_6_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -50288,6 +50684,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_7_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -51423,6 +51823,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_27_2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -51597,6 +52001,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_27_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -51770,6 +52178,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_25_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -52442,6 +52854,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_7_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -53829,6 +54245,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_15_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -54828,6 +55248,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_14_5
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -55303,6 +55727,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_28_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -55323,6 +55751,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1550290738}
   - component: {fileID: 1550290737}
+  - component: {fileID: 1550290739}
   m_Layer: 0
   m_Name: RefugeLight_A3R6
   m_TagString: Untagged
@@ -55410,6 +55839,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1550290739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550290736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &1550340201
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -56503,6 +56961,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_11_3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -56897,6 +57359,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1622347627}
   - component: {fileID: 1622347628}
+  - component: {fileID: 1622347629}
   m_Layer: 0
   m_Name: GlassCase_A3R6a_Light
   m_TagString: Untagged
@@ -56984,6 +57447,35 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1622347629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1622347626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &1623483550
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -57047,6 +57539,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_10_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -57498,6 +57994,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_12_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -57663,6 +58163,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_8_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -57922,6 +58426,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_11_6
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -58148,6 +58656,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_13_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -58889,6 +59401,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_14_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -60032,6 +60548,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_28_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -60105,6 +60625,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_24_0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -60784,6 +61308,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_11_4
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -60857,6 +61385,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_24_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -61489,6 +62021,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_6_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -62607,6 +63143,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_15_6
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -62855,6 +63395,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1816343620}
   - component: {fileID: 1816343621}
+  - component: {fileID: 1816343622}
   m_Layer: 0
   m_Name: GlassCase_A3R6b_Light
   m_TagString: Untagged
@@ -62942,6 +63483,35 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!114 &1816343622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1816343619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1 &1828665239
 GameObject:
   m_ObjectHideFlags: 0
@@ -62952,6 +63522,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1828665241}
   - component: {fileID: 1828665240}
+  - component: {fileID: 1828665242}
   m_Layer: 0
   m_Name: MoonLight
   m_TagString: Untagged
@@ -63039,6 +63610,35 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1828665242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1828665239}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1001 &1835075392
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63102,6 +63702,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_7_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -63365,6 +63969,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_10_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -64398,6 +65006,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_14_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -64797,6 +65409,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_41_1
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -64970,6 +65586,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_27_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -65559,6 +66179,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_12_3
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -68215,6 +68839,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_11_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -68676,6 +69304,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
       propertyPath: m_Name
       value: DividerUpper_111_2
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -69872,6 +70504,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_13_3
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -70159,6 +70795,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_13_5
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -70814,6 +71454,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: DividerUpper_111_4
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce65f75762be01d9bae8fcca267c52ee, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -71172,6 +71816,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_13_6
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -71430,6 +72078,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_29_2
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -71503,6 +72155,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_15_4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -72186,6 +72842,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Water_15_0
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -72320,6 +72980,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
       propertyPath: m_Name
       value: Water_6_6
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bd58fd5217a57a4ba6f29e2fe4d8d67, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

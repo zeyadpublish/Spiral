@@ -1,0 +1,16 @@
+Built Assets/SpiralNightmares/Scenes/SN_MainMenu.unity
+Objects: 127, missing scripts: 0
+Canvas mode: ScreenSpaceCamera, camera: MainCamera, planeDistance 1, scaler ScaleWithScreenSize (1920.00, 1080.00) match 0.5
+EventSystem: True, InputSystemUIInputModule: True
+Controller: True, menu buttons 6 [Continue, New Game, Chapter Select, Multiplayer, Settings, Quit], chapter buttons 24
+Chapter button components: 19, pointing at scenes in build: 24/24
+Main button persistent onClick handlers: 6
+Images without sprite (unexpected): 0, texts without font: 0
+Cross-named objects: 0
+Background sprite: True 2048x1152
+EditorBuildSettings (27): SN_MainMenu | SN_Phase1_Temple | SN_Phase1_StreamAnnex | SN_Ch1_Act1_SunkenNecropolis | SN_Ch1_Act2_SunkenNecropolis | SN_Ch1_Act3_SunkenNecropolis | SN_Ch1_Act4_SunkenNecropolis | SN_Ch2_Act1_CandyFactory | SN_Ch2_Act2_CandyFactory | SN_Ch2_Act3_CandyFactory | SN_Ch2_Act4_CandyFactory | SN_Ch3_Act1_FloatingCarnevale | SN_Ch3_Act2_FloatingCarnevale | SN_Ch3_Act3_FloatingCarnevale | SN_Ch3_Act4_FloatingCarnevale | SN_Ch4_Act1_AbandonedInstitute | SN_Ch4_Act2_AbandonedInstitute | SN_Ch4_Act3_AbandonedInstitute | SN_Ch4_Act4_AbandonedInstitute | SN_Ch5_Act1_FoundryOfHollows | SN_Ch5_Act2_FoundryOfHollows | SN_Ch5_Act3_FoundryOfHollows | SN_Ch5_Act4_FoundryOfHollows | SN_Ch6_Act1_MirrorLighthouse | SN_Ch6_Act2_MirrorLighthouse | SN_Ch6_Act3_MirrorLighthouse | SN_Ch6_Act4_MirrorLighthouse
+Index 0 is main menu: True, chapter act scenes present: 24/24
+main_menu.png: magenta 0.000%, pure black 8.58%
+chapter_select.png: magenta 0.000%, pure black 20.18%
+settings.png: magenta 0.000%, pure black 26.83%
+Verify done.
